@@ -1,4 +1,4 @@
-# Mini Linux Job Runner
+# Linux Job Runner
 
 A C++20 command-line process supervisor for Linux. It launches commands,
 captures stdout and stderr, enforces timeouts and resource limits, forwards
